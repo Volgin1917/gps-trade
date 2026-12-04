@@ -1,0 +1,119 @@
+<!-- ================= FOOTER ================= -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__t">
+      <div>
+        <div class="ftr__logo"><span class="logo__m">ГПС</span><span><b>Гидропроектстрой</b><span>gps-trade.online</span></span></div>
+        <p style="max-width:34ch">ООО «Гидропроектстрой». Оптовые поставки с 2014 года: интерьерное стекло, готовые курятники, комплектация помещений мебелью «под ключ».</p>
+        <div class="mess">
+          <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic"><use href="#i-tg"/></svg></a>
+          <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+          <a href="mailto:opt@gps-trade.online" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Направления</h5>
+        <ul>
+          <li><a href="#/steklo" data-route="steklo">Стекло Дизайн</a></li>
+          <li><a href="#/kuryatnik" data-route="kuryatnik">Курятник Старт</a></li>
+          <li><a href="#/komplektaciya" data-route="komplektaciya">Комплектация помещений</a></li>
+          <li><a href="#/keysy" data-route="keysy">Кейсы</a></li>
+          <li><a href="#/blog" data-route="blog">Блог и глоссарий</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Закупщикам</h5>
+        <ul>
+          <li><a href="#/zakupshchikam" data-route="zakupshchikam">Оптовые условия</a></li>
+          <li><button data-modal="price" style="background:none;border:0;padding:0;cursor:pointer;color:#A9B4C0">Прайс-лист</button></li>
+          <li><button data-modal="sample" style="background:none;border:0;padding:0;cursor:pointer;color:#A9B4C0">Образцы</button></li>
+          <li><a href="#/zakupshchikam" data-route="zakupshchikam">Тендерный отдел</a></li>
+          <li><a href="#/dokumenty" data-route="dokumenty">Документы и сертификаты</a></li>
+          <li><a href="#/o-kompanii" data-route="o-kompanii">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Контакты</h5>
+        <ul>
+          <li><a href="tel:+78422250140" class="mono" style="font-size:16px;color:#fff">+7 (8422) 250-140</a></li>
+          <li><a href="mailto:opt@gps-trade.online">opt@gps-trade.online</a></li>
+          <li><a href="mailto:tender@gps-trade.online">tender@gps-trade.online</a></li>
+          <li style="color:#8FA0B2">Ульяновск, Московское шоссе, 24/2, корпус 3</li>
+          <li style="color:#8FA0B2">Пн–Пт 9:00–18:00 (МСК+1)<br>отгрузка до 17:00</li>
+        </ul>
+        <button class="btn btn--accent btn--sm mt16" data-modal="kp">Оставить заявку</button>
+      </div>
+    </div>
+    <div class="ftr__b">
+      <span>© 2014–<span id="yr">2026</span> ООО «Гидропроектстрой» · ИНН 7325142860 · ОГРН 1147325004812</span>
+      <span style="display:flex;gap:18px;flex-wrap:wrap">
+        <a href="#/politika" data-route="politika">Политика конфиденциальности</a>
+        <a href="#/oferta" data-route="oferta">Публичная оферта</a>
+        <a href="#/dokumenty" data-route="dokumenty">Карточка предприятия</a>
+      </span>
+      <span style="width:100%;opacity:.7">Демонстрационный макет сайта: цены, телефоны, реквизиты и фотографии приведены как пример наполнения.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MOBILE BAR ================= -->
+<div class="mbar">
+  <a href="tel:+78422250140"><svg class="ic"><use href="#i-phone"/></svg>Позвонить</a>
+  <button class="accentbar" data-modal="kp"><svg class="ic"><use href="#i-cart"/></svg>Оставить заявку</button>
+</div>
+
+<!-- ================= MODAL ================= -->
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovTitle">
+  <div class="ov__bg" data-close-ov></div>
+  <div class="ov__d">
+    <div class="ov__h">
+      <div><h3 id="ovTitle">Запросить коммерческое предложение</h3><p class="ov__sub" id="ovSub">Ответим в течение 2 часов в рабочее время: цена, срок, условия оплаты и документы.</p></div>
+      <button class="ov__x" data-close-ov aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="ov__b">
+      <form class="form" id="ovForm" data-form="modal" novalidate>
+        <div class="form__r">
+          <div class="f"><label for="mn">Имя <span class="req">*</span></label><input class="inp" id="mn" name="name" placeholder="Иван Петров" autocomplete="name"><span class="err">Укажите имя</span></div>
+          <div class="f"><label for="mc">Компания</label><input class="inp" id="mc" name="company" placeholder="ООО «Стройинвест»" autocomplete="organization"></div>
+        </div>
+        <div class="form__r">
+          <div class="f"><label for="mp">Телефон <span class="req">*</span></label><input class="inp" id="mp" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel"><span class="err">Введите телефон полностью</span></div>
+          <div class="f"><label for="me">Email <span class="req">*</span></label><input class="inp" id="me" name="email" type="email" placeholder="zakupka@company.ru" autocomplete="email"><span class="err">Проверьте адрес почты</span></div>
+        </div>
+        <div class="form__r">
+          <div class="f"><label for="md">Направление</label><select class="inp" id="md" name="direction">
+            <option>Стекло Дизайн</option><option>Курятник Старт</option><option>Комплектация помещений</option><option>Несколько направлений</option></select></div>
+          <div class="f"><label for="mv">Объём партии</label><input class="inp" id="mv" name="volume" placeholder="например, 380 м² триплекса 6+6"></div>
+        </div>
+        <div class="f"><label for="mm">Комментарий</label><textarea class="inp" id="mm" name="comment" placeholder="Сроки, адрес доставки, требования к документам"></textarea></div>
+        <label class="consent"><input type="checkbox" name="agree"><span>Согласен на обработку персональных данных в соответствии с <a href="#/politika" data-route="politika">политикой конфиденциальности</a> <span class="req">*</span></span></label>
+        <button class="btn btn--accent btn--block" type="submit" id="ovSubmit">Отправить заявку<svg class="ic"><use href="#i-arrow-r"/></svg></button>
+      </form>
+      <div class="success" id="ovSuccess">
+        <div class="success__ic"><svg class="ic"><use href="#i-check"/></svg></div>
+        <h4>Заявка принята</h4>
+        <p>Менеджер свяжется в течение 2 часов в рабочее время. Копию заявки отправили на указанный email.</p>
+        <span class="success__n mono" id="ovNum">Заявка № 0000</span>
+        <div class="row mt24" style="justify-content:center;gap:10px">
+          <button class="btn btn--line btn--sm" id="ovReqBtn">Открыть «Мои заявки»</button>
+          <button class="btn btn--dark btn--sm" data-close-ov>Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DRAWER ================= -->
+<div class="dw" id="dw" role="dialog" aria-modal="true" aria-label="Мои заявки">
+  <div class="dw__bg" data-close-dw></div>
+  <div class="dw__p">
+    <div class="dw__h">
+      <div><b>Мои заявки</b><p class="xs muted" style="margin-top:2px">Список заявок текущей сессии</p></div>
+      <button class="ov__x" data-close-dw aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="dw__b" id="reqList"></div>
+  </div>
+</div>
+
+<!-- ================= TOASTS ================= -->
+<div class="toasts" id="toasts" aria-live="polite"></div>

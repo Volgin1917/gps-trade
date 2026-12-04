@@ -1,0 +1,10 @@
+services:
+  site:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gps-trade:local
+    container_name: gps-trade-site
+    ports:
+      - "8080:80"
+    restart: unless-stopped
