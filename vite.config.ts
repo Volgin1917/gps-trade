@@ -10,5 +10,16 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     sourcemap: false,
+    manifest: true,
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        landing: 'src/landings/landing.ts',
+      },
+      output: {
+        entryFileNames: (chunk) =>
+          chunk.name === 'landing' ? 'landings/landing.js' : 'assets/[name]-[hash].js',
+      },
+    },
   },
 });
