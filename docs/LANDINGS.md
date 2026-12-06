@@ -22,7 +22,7 @@
 src/landings/
   data/                 # по одному .json на товар (контент страницы)
     triplex-8mm.json
-    kur-yatnik-20.json
+    kur-yatnik.json
   template.mjs          # чистый ES-модуль: renderLanding(product, opts) -> HTML-строка
   landing.ts            # клиентский бандл: initInteractions() + импорт CSS
 src/site/
@@ -47,7 +47,7 @@ scripts/
 ## URL-схема
 
 `https://gps-trade.online/landings/<slug>/`, где `<slug>` — kebab-case латиницей
-(например, `triplex-8mm`, `kur-yatnik-20`). Префикс `/landings/` исключает коллизии
+(например, `triplex-8mm`, `kur-yatnik`). Префикс `/landings/` исключает коллизии
 с маршрутами сайта и SPA-фолбэком nginx.
 
 ## Модель данных
